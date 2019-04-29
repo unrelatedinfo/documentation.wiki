@@ -1,6 +1,6 @@
-## Edgerouter X and UniFi guest network configuration.
+# Edgerouter X and UniFi guest network configuration.
 
-# ER-X configuriaton.
+## ER-X configuriaton.
 
 First start by creating the vlan from the dashboard shown below:
 [[images/Dashboard_Create_Vlan.png]]
@@ -14,7 +14,7 @@ Next we should see the vlan showing up in the dashboard:
 When the vlan is created it's time to add the dhcpd for the range:
 [[images/dhcp_add.png]]
 
-# UniFi Controller configration.
+## UniFi Controller configration.
 Start by navigating to the settings on the Unifi controller (cogwheel at the bottom):
 [[images/settings.png]]
 
