@@ -8,3 +8,6 @@ Fill in the fields according to your desire or follow what is shown below:
 
 Next we should see the vlan showing up in the dashboard:
 [[images/vlan_dash.png]]
+
+When the vlan is created it's time to add the dhcpd for the range:
+[[images/dhcp_add.png]]
