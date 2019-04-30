@@ -23,6 +23,7 @@ set service dns dynamic interface eth0 service custom-cloudflare options zone=do
 ```
 	
 NOTE: If a subdomain is set, it must also exist in the Cloudflare portal. The command above will only update an existing domain.
+
 6. Commit the changes and save the configuration.
 ```
 commit ; save
