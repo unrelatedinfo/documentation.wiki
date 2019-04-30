@@ -13,6 +13,7 @@ set service dns dynamic interface eth0 service custom-cloudflare password <cloud
 ```
 	
 NOTE: The Cloudflare API key is used as the password. This key can be found in your Cloudflare profile.
+
 4. Define the dynamic DNS protocol.
 ```
 set service dns dynamic interface eth0 service custom-cloudflare protocol cloudflare
