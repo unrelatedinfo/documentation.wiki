@@ -7,3 +7,16 @@ First a huge thank you to Crosstalk Solutions for making the videos for this, li
 
 1. Set up mdns:
 [[images/erx_mdns.png]]
+
+2. Create a Firewall/NAT Groups:
+[[images/erx_lan_group.png]]
+
+3. Add the required information for RFC1918:
+[[images/erx_lan_group_conf.png]]
+
+4. Create new rulesets under the Firewall Policies tab:
+[[images/erx_firewall_rulesets.png]]
+
+We require 2 rulesets, one for what is allowed via the Router and one for the vlan local.
+
+5. 
