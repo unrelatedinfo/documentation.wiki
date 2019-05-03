@@ -19,4 +19,8 @@ First a huge thank you to Crosstalk Solutions for making the videos for this, li
 
 We require 2 rulesets, one for what is allowed via the Router and one for the vlan local.
 
-5. 
+5. Set the interface for the *_In ruleset:
+[[images/erx_fw_interface.png]]
+
+6. Add Ruleset Rules:
+[[images/erx_fw_ruleset.png]]
