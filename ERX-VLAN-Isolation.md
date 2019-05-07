@@ -24,3 +24,6 @@ We require 2 rulesets, one for what is allowed via the Router and one for the vl
 
 6. Add Ruleset Rules:
 [[images/erx_fw_ruleset.png]]
+
+7. Add rule to allow Related/Established.
+[[images/erx_fw_allow_related_basic.png]]
